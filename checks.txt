@@ -1,0 +1,11 @@
+check.py
+graph volume and Killing current OK
+directional second variation multiplied by W cubed OK
+throat coordinates, lapse, shift and inverse radial coefficient OK
+throat barrier divergence OK
+ordinary horizon extension OK
+ordinary horizon lower barrier divergence OK
+Euclidean lower barrier and radial flux OK
+oriented electromagnetic momentum and magnetic potential OK
+Gaussian null Ricci equations at a degenerate cut OK
+Gaussian null electromagnetic equations at a degenerate cut OK

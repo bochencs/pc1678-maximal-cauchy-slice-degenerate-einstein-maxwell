@@ -1,0 +1,299 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxtext,newtxmath}
+\usepackage[margin=22mm,top=22mm,bottom=23mm]{geometry}
+\usepackage{xcolor,microtype,needspace,titlesec}
+\usepackage{fancyhdr,lastpage}
+\usepackage[bookmarksopen=true,hidelinks]{hyperref}
+\definecolor{ink}{HTML}{162F45}
+\definecolor{accent}{HTML}{00766D}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.4pt plus 1.2pt minus 0.6pt}
+\setlength{\emergencystretch}{18pt}
+\linespread{1.01}
+\raggedbottom\pagestyle{empty}
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\titleformat{\section}{\sffamily\bfseries\Large\color{ink}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 2pt}{4pt}
+\newcommand{\parthead}[2]{
+  {\sffamily\bfseries\color{accent}\small #1\par}
+  \vspace{1pt}{\sffamily\bfseries\color{ink}\fontsize{22}{25}\selectfont #2\par}
+  \vspace{3pt}}
+\newcommand{\lead}[1]{\textcolor{accent}{\textsf{\textbf{#1}}}}
+\newcommand{\checkfile}[1]{\texttt{#1}}
+
+\definecolor{muted}{HTML}{395265}
+\definecolor{ruleline}{HTML}{afc8cd}
+\setlength{\headheight}{14pt}
+\setlength{\headsep}{14pt}
+\setlength{\footskip}{31pt}
+\renewcommand{\headrule}{\color{ruleline}\hrule height .5pt width \headwidth}
+\renewcommand{\footrule}{\color{ruleline}\hrule height .5pt width \headwidth}
+\renewcommand{\footruleskip}{8pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{accent}PC-1678 \quad / \quad MAXIMAL SLICES}
+\fancyhead[R]{\sffamily\footnotesize\color{muted}Degenerate and mixed horizons}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Mathematical relativity}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{muted}\thepage\hspace{0.6em}/\hspace{0.6em}\pageref*{LastPage}}
+\hypersetup{pdftitle={Degenerate and mixed horizons},pdfsubject={Stationary Einstein--Maxwell equations}}
+\begin{document}
+\parthead{MAIN RESULT}{A maximal Cauchy slice with degenerate\\and nondegenerate black hole ends}
+\section*{1. Result}\addcontentsline{toc}{section}{1. Result}
+
+\lead{Theorem.} In a smooth four-dimensional stationary asymptotically flat Einstein--Maxwell domain of outer communications, suppose the complete stationary field $K$ generates every future horizon component, including at least one degenerate component. Use the regular exterior assumptions of [1, Definition 2.1 and section 3.4.1]. In particular the domain is globally hyperbolic with a regular spacelike slice reaching compact cross-sections of all the future horizons, as in $\mathcal I^+$-regularity. The fields are smooth there and invariant under $K$. In a stationary rest frame at infinity use the standard differentiable falloff $g-\eta=O_3(R^{-1})$, $F=O_2(R^{-2})$, with corresponding local Hölder control. These orders follow in the asymptotic convention of [1, (2.9)--(2.10)]. We require no global electromagnetic vector potential.
+
+There exists a smooth spacelike maximal Cauchy surface in the exterior. At infinity it is asymptotically orthogonal to $K$, with induced metric $\delta+O_2(R^{-1})$ and second fundamental form $O_1(R^{-1-\alpha})$ for some $\alpha>1/2$. At every degenerate end it is asymptotically cylindrical with bounded second fundamental form. At every nondegenerate end it closes smoothly at a bifurcation sphere in the local extension. Its Killing lapse is positive in the interior, tends to one at infinity and tends to zero at every horizon. Its shift tends to zero at every horizon. The Killing translates foliate the exterior.
+
+This answers the maximal-slice question PC-1678 under the regular exterior convention. No axial Killing field on the exterior is assumed. With the same metric falloff, the geometric conclusion also holds without assuming that $F$ inherits the stationarity, as explained in section 3. We separate the geometric existence question from a qualification about magnetic fluxes in the staticity application.
+
+\lead{Idea.} Solve compact Dirichlet problems. A first estimate at a degenerate end only needs to beat the time scale $1/r$ of that end. Move its truncation in faster than the outer radius grows. The flux of the tangential part of $K$ across a nearby interior cut then tends to zero. If heights on the compact region escaped to one side, all the other ends would contribute flux of the same sign, bounded away from zero in total. This gives the missing uniform height bound without imposing timelikeness of $K$ near a degenerate horizon.
+
+\section*{2. End times and comparison equations}\addcontentsline{toc}{section}{2. End times and comparison equations}
+
+The structure theorem [2, Theorem 4.5] gives stationary product coordinates with a smooth temporal coordinate increasing at unit rate under $K$. The reference section is spacelike up to the compact future cuts. Denote this first temporal coordinate by $t_0$. Its differential has $dt_0(K)=1$ up to the cuts. Thus $K$ is nonzero and future directed on each horizon. All subsequent changes to stationary time amount to changing the height of a section over the same orbit space. The domain is simply connected and the cuts are spheres by [2, Corollaries 2.4--2.5]. There is one flat end for the domain communicating with the chosen infinity [2, Theorem 2.3].
+
+We may take $t_0$ equal to the stationary rest time $t_\infty$ near infinity. For clarity, if necessary put $\sigma=t_\infty-t_0$. This is stationary. The timelike condition with $dt_0(K)=1$ implies $|d\sigma|\le C$ and hence $|\sigma|\le CR$ in rest coordinates. Interpolate by $t_0+\chi(\log R)\sigma$ with $0\le\chi\le1$. First raise $\chi$ smoothly from zero to a small positive constant on a fixed compact radial annulus. Use the strict timelike margin for $dt_0$ on this annulus. Then increase it to one with $|\chi'|\le c\chi$. The covector $(1-\chi)dt_0+\chi dt_\infty$ has distance at least $c_0\chi$ from the cone boundary, by convexity and the uniform margin for $dt_\infty$. The extra term $\sigma\,d\chi$ has norm at most $Cc\chi$. Choose $c$ sufficiently small.
+
+Write the resulting time as $t$, with $K=\partial_t$, and use the stationary decomposition
+\[
+ g=-N^2dt^2+h_{ij}(dx^i+\beta^i dt)(dx^j+\beta^j dt).
+\]
+For a spacelike graph $t=f(x)$ with future conormal convention $1+\beta\cdot df>0$, set
+\[
+ W(p)=\sqrt{(1+\beta\cdot p)^2-N^2 |p|_h^2},\qquad
+ J^i(p)=\sqrt{\det h}\,
+ \frac{(1+\beta\cdot p)\beta^i-N^2 h^{ij}p_j}{W(p)} .
+\]
+The volume density is $\sqrt{\det h}\,W(df)$. Its derivative in $df$ is $J$, and maximality reads $\partial_iJ^i(df)=0$. The derivative of $J$ in $p$ is negative definite on this branch, by strict concavity of the timelike norm restricted to the affine plane $(1+\beta\cdot p,Np)$ in the future cone. The tangent vectors to that plane cannot be radial. This argument does not require $K$ timelike.
+
+Use a strict lower barrier $b$ when $\partial_iJ^i(db)<0$, and a strict upper barrier when it is positive. There cannot be an interior minimum of $t-b$ on a maximal surface in the first case, or an interior maximum in the second. At contact the tangent space is the graph tangent space, so locally the surface is a graph over the stationary coordinates. The sign follows by testing the difference of Hessians there.
+
+There is also an intrinsic conservation law. The tangential projection $K^\top$ on any maximal surface has zero divergence by the Killing equation. Where the surface is a graph, its coordinate density $\sqrt{\det h_{\rm graph}}(K^\top)^i$ is exactly $J^i(df)$, by differentiating the induced volume under the variation $f\mapsto f+\lambda v$. We take flux positive in the direction toward a removed end.
+
+\section*{3. The cylindrical time and its two barriers}\addcontentsline{toc}{section}{3. The cylindrical time and its two barriers}
+
+On a degenerate component take Gaussian null coordinates $(v,u,y)$ for $K=\partial_v$, with $u=0$ on the horizon and $u>0$ outside. The extremal horizon classification [3, Theorem 1.2 and the static case following it] applies to the spherical Einstein--Maxwell data. In particular, after $u=\Gamma(y)r$ and choosing section coordinates, the leading near-horizon metric is
+\[
+ g_0=\Gamma(y)(-C^2r^2dv^2+2\,dv\,dr)
+       +\gamma_{ab}(y)(dy^a+k^a r\,dv)(dy^b+k^b r\,dv).
+\]
+Here $\Gamma,C>0$, $C$ is constant, and $k$ is Killing for $\gamma$ and preserves $\Gamma$. This includes $k=0$. The rotation used here acts only on the leading model. The remainder is $O(r)$ with all fixed orders of derivatives in the coframe $r\,dv,dr/r,dy$ on rescaled compact annuli. Indeed the smooth Gaussian null coefficients are the coefficients of $u^2dv^2$, $u\,dv\,dy$, $dy^2$ and the fixed term $2\,dv\,du$. Each difference from its value at $u=0$ has a factor $u$.
+
+\lead{Horizon equations.} Here are details for the optional case in which $F$ need not inherit the symmetry. Write the metric in the form
+\[
+ g=2\,dv\,du+u^2 H\,dv^2+2u X_a\,dv\,dy^a+\gamma_{ab}\,dy^a dy^b .
+\]
+At $u=0$ let $\psi=F_{vu}$, $p_a=F_{ua}$ and $D_{ab}=F_{ab}$. The Raychaudhuri and Einstein equations give $F_{va}=(*F)_{va}=0$ there. The $vab$ components of the two Maxwell closure equations give $\partial_v D=0$ and $\partial_v\psi=0$. The equation
+\[
+ \operatorname{Ric}_{ua}=2(\psi p_a+D_{ab}p^b)
+\]
+then gives $\partial_v p=0$ wherever $\psi^2+D_{ab}D^{ab}/2>0$, by invertibility on the two-plane. There $\partial_u F_{va}=\partial_a\psi$ by closure. In $\nabla_\mu F^{\mu a}=0$ use $F^{va}=p^a$ and
+\[
+ \partial_u F^{ua}=\partial^a\psi-X^a\psi-X^b D_b{}^a
+\]
+at the horizon. This gives the intrinsic Maxwell equation [3, (2)]. It holds trivially in the interior of the common zero set and by continuity everywhere else. The $ab$ and $uv$ Einstein equations at the horizon give
+\[
+ \begin{aligned}
+ \operatorname{Ric}(\gamma)_{ab}
+ &=\tfrac12 X_a X_b-\nabla_{(a}X_{b)}+
+ (\psi^2+D_{cd}D^{cd}/2)\gamma_{ab},\\
+ H&=\tfrac12 |X|^2-\tfrac12\operatorname{div}X-\psi^2-D_{ab}D^{ab}/2 .
+ \end{aligned}
+\]
+Indeed the spacetime Ricci components on the left before rearranging are $\operatorname{Ric}(\gamma)_{ab}+\nabla_{(a}X_{b)}-X_a X_b/2$ and $H-|X|^2/2+\operatorname{div}X/2$. Thus [3] applies to the metric even in this case. Only the metric is rescaled below.
+
+\clearpage For example, in the usual extremal Kerr--Newman normalization one can take $C=1$. With horizon radius $r_+$, spin parameter $a$ and $D_+=r_+^2+a^2$, the model coefficients are
+\[
+ \Gamma=r_+^2+a^2\cos^2\theta,\qquad
+ \gamma=\Gamma\,d\theta^2+\frac{D_+^2\sin^2\theta}{\Gamma}\,d\phi^2,
+ \qquad k=\frac{2a r_+}{D_+}\,\partial_\phi.
+\]
+In Gaussian null form the horizon one-form is $X=\Gamma^{-1}(\gamma(k,\cdot)-d\Gamma)$. Substitution of $u=\Gamma r$ absorbs its gradient part into $2\,dv\,du$. The static spherical case has $a=0$.
+
+\lead{Barriers.} Set
+\[
+ t=v+\frac{1}{C^2r},\qquad s=\log r .
+\]
+In the leading model the spatial metric, lapse and shift are
+\[
+ h_0=\Gamma C^{-2}ds^2+\gamma(dy+C^{-2}k\,ds,dy+C^{-2}k\,ds),
+ \qquad N_0=C r\sqrt{\Gamma},\qquad \beta_0=rk .
+\]
+Consequently $h-h_0=O(r)$, $N/N_0=1+O(r)$, and $\beta-rk=O(r^2)$ in $(s,y)$ with the differentiated bounds. In particular $t$ is temporal and $dr$ is spacelike there.
+
+Fix $0<d<1$, for example $d=1/2$. On the model a radial graph has $\beta_0\cdot df=0$, $W^2=1-C^4 r^2 f_s^2$ and
+\[
+ J^s_0(df)=-\sqrt{\det h_0}\,\frac{C^4 r^2 f_s}{W}.
+\]
+The angular current is a multiple of the density times $k$ with coefficient invariant under $k$, and has zero angular divergence. Substitution of $b_\pm=\pm r^{-d}$ gives
+\[
+ \partial_iJ^i(db_\pm)=
+ \pm\sqrt{\det h_0} C^4 d(2-d) r^{2-d}+o(r^{2-d}).
+\]
+Indeed the shift error and its derivatives are $O(r^2)$, the relative errors in the linear slope term are $O(r)$, and the nonlinear corrections to $W$ are $O(r^{2-2d}+r^{2-d})$. The change of the leading angular shift from the nonlinear factor contributes at most $O(r^{3-2d})$, also lower order. Thus on a fixed small collar the two graphs are spacelike strict upper and lower barriers. Adding constants changes neither inequality.
+
+\section*{4. The ordinary horizon and infinity}\addcontentsline{toc}{section}{4. The ordinary horizon and infinity}
+
+\lead{Nondegenerate components.} The zeroth law gives constant surface gravity $\kappa$ on each component. Its sign is positive. Indeed for the exterior coordinate $u>0$ in the metric below, $g^{uu}=2\kappa u+O(u^2)$. If $\kappa<0$, the gradient of $u$ is future timelike in a full outer collar, since it limits to $K$ on the horizon. Future causal curves there cannot increase $u$ to leave the collar for infinity. This contradicts membership in the domain of outer communications. In smooth stationary Gaussian null coordinates the metric has the form
+\[
+ 2\,dv\,du-2\kappa u\,dv^2+u^2 F_0\,dv^2+2u h_a\,dv\,dy^a+
+       \gamma_{ab}\,dy^a dy^b .
+\]
+Use $u=\kappa x^2/2$ and $t=v-\kappa^{-1}\log x$. The first two terms become $dx^2-\kappa^2 x^2dt^2$. The time is temporal, $K$ is timelike, $N=\kappa x(1+O(x^2))$, $\beta^x=O(x^3)$, $\beta^a=O(x^2)$, $h^{xx}=1+O(x^2)$ and $h^{xa}=O(x)$. All estimates admit ordinary smooth differentiation. On $x\ge e>0$ set
+\[
+ b_\pm=\pm(x^d-e^d).
+\]
+The radial current is $\mp\sqrt{\det\gamma(0)}\,\kappa^2 d\, x^{1+d}+o(x^{1+d})$. Its derivative has the corresponding leading factor $(1+d)x^d$, and angular divergence is $O(x^2)$. Thus $b_+$ is a strict lower barrier and $b_-$ a strict upper barrier. Their fluxes at $x=e$, oriented toward decreasing $x$, are positive and negative, respectively.
+
+\clearpage \lead{Flat end.} Choose a stationary time with maximal level surfaces sufficiently far out, as in [4, proof of Theorem 4.2]. Here is a direct construction. In the original end coordinates solve $\partial_iJ^i(df)=0$ outside a large ball with $|\partial^j f|=O(R^{1-\alpha-j})$ for some $1/2<\alpha<1$. After scaling space and time by the starting radius $L$, cut off the metric perturbation on the fixed annulus $1<|X|<2$ to make it zero inside. The scaled perturbation is $O(L^{-1})$ in the weighted $C^{2,\lambda}_{-1}$ norm. Here $C^{k,\lambda}_p$ uses the usual local Hölder norm on unit rescaled annuli divided by the radius to the power $p$, with ordinary norms on the central ball. Take $0<\lambda<1$.
+
+The linearization at Minkowski data and $f=0$ is $-\Delta$. This maps $C^{3,\lambda}_{1-\alpha}$ with $f(0)=0$ isomorphically onto $C^{1,\lambda}_{-1-\alpha}$. For the inverse use the Newton kernel with its value at the origin subtracted. The integral for a source of size $(1+|X|)^{-1-\alpha}$ converges since the far difference is $O(|X||Y|^{-2})$. Splitting at $|Y|=2|X|$ gives growth $O((1+|X|)^{1-\alpha})$, and rescaled interior Schauder estimates give the derivative bounds. The sublinear harmonic kernel consists of constants. The graph operator is smooth between these spaces near zero by its displayed divergence formula. The implicit function theorem gives a small spacelike graph. Use a further cutoff in the scaled annulus $2<|X|<3$ for joining the time functions and then undo the scaling. The new stationary time has $N-1,\beta=O_2(R^{-\alpha})$ and $h-\delta=O_2(R^{-1})$, since the new spatial metric receives only terms of order $R^{-2\alpha}$ or smaller in addition to the original error.
+
+Now $\partial_iJ^i(0)=0$, so the total flux of $J(0)$ across a coordinate sphere is a fixed finite number $Q_0$. With $0<d'<\alpha$, choose a fixed $A>0$ with $4\pi A>|Q_0|+2$. At the outer truncation radius $L_j$ use
+\[
+ b_\pm=\pm A(R^{-1}+R^{-1-d'}-L_j^{-1}-L_j^{-1-d'}).
+\]
+Then $\partial_iJ^i(db_\pm)=\mp A d'(1+d')R^{-3-d'}+O_A(R^{-3-\alpha})$ in Cartesian coordinates. This follows since the derivative of $J$ at zero is $-I+O_1(R^{-\alpha})$ and $db_\pm=O(R^{-2})$. They are strict lower and upper barriers, respectively, on one fixed sufficiently large end. The outward fluxes at $L_j$ tend to $Q_0\pm 4\pi A$.
+
+\lead{Joining the times.} The horizon times used above both exceed the original regular time by a quantity tending uniformly to $+\infty$. Subtract a constant from each new time so it lies below the original one at the outer edge of its collar. Take a smooth maximum equal to the larger argument off a narrow transition region. Its differential is a convex combination of two temporal differentials, and $Kt=1$ is preserved. The resulting global $t$ is Cauchy. Indeed the cone bounds for causal curves parametrized by $t$ are
+\[
+ |dr/dt|\le Cr^2,\qquad |dx/dt|\le Cx,\qquad |dR/dt|\le C
+\]
+in the respective ends. No end can be reached at finite $t$. On compact coordinate regions finite time gives bounded spatial speed, hence extension.
+
+\section*{5. Compact maximal surfaces and the first height bound}\addcontentsline{toc}{section}{5. Compact maximal surfaces and the first height bound}
+
+Choose $L_j\to\infty$ and truncate the slice $t=0$ at $R=L_j$ and at $r=e_j$ or $x=e_j$ on each horizon end, where $e_j=L_j^{-3}$. Denote the resulting compact surface with boundary by $S_j$.
+
+Choose a stationary future timelike vector field $Y$ with $dt(Y)=1$, preserving the radial variable on each far end. On ordinary and flat ends take $Y=K$. On a degenerate end take $Y$ tangent to $r=\mathrm{const}$ and orthogonal there to the angular cuts. Such a timelike choice exists since $dr$ is spacelike. In the leading model it is $\partial_t-rk$. On rescaling about $r=\ell$ by $r=\ell z$, $\tau=\ell t$, the fields $Y/\ell$ in the rescaled chart converge smoothly on compact annuli to the corresponding timelike field. Interpolate by convex combinations on the compact part. The flow is complete since no trajectory can escape in finite $t$.
+
+\clearpage \lead{Dirichlet problem.} Apply Bartnik [5, Theorem 4.1] to the interior of $S_j$ with its indicated boundary and prescribed mean curvature zero. Use $Y/\sqrt{-g(Y,Y)}$ for the reference unit timelike field. To check compact containment, its domain of dependence projects along $Y$ into $S_j$. The corresponding stationary spatial coordinates also stay in the truncated compact region because $Y$ preserves the cut cylinders. A point with such a spatial coordinate and sufficiently large positive time is chronologically after a fixed point of $t=0$ beyond the outer cut. Indeed each spatial point can be reached by a timelike curve from the asymptotic region. Translate the curve in stationary time and join to its initial point in the end, allowing an arbitrarily long wait. Openness and compactness give a common time threshold for this fixed $j$. A past-inextendible continuation through that exterior point misses $S_j$. The reverse argument bounds negative time. Thus $\overline{D(S_j)}$ is compact. Enclose it in the interior of a compact globally hyperbolic causal diamond by using sufficiently early and late points on an end time orbit, again by compactness. The diamond is causally convex, so achronality there gives achronality in the full domain. This verifies the standard data condition of [5].
+
+We obtain a compact achronal hypersurface $M_j$ spanning the prescribed cuts, a graph along $Y$ over $S_j$, smooth and spacelike in the interior. Indeed Bartnik's homotopy is along the timelike curves with boundary fixed. There are no null chords of the boundary since it lies in a spacelike Cauchy level. For continuity at the prescribed cuts, use compact containment in the diamond. A limit above a cut cannot be interior by the flow projection. Thus it lies on the prescribed boundary, which has height zero. We will only use continuity at these cuts.
+
+\lead{Achronality.} Fix a compact region of stationary spatial coordinates containing all joining regions and reaching the fixed interfaces where the barriers apply. Its product with $\mathbb R$ is called the central region. The time oscillation of $M_j$ there is bounded by a constant independent of $j$. For two spatial points in this compact region, one can travel from the first to the end and back to the second by future timelike curves with an arbitrarily long intervening wait. A uniform upper bound for the required time follows by openness, stationarity and compactness of the pairs. Thus sufficiently separated times are impossible on an achronal surface. Let $a_j$ be the height at any one point of $M_j$ on a fixed large sphere in the flat end. Since one can travel in either direction between that sphere and $R=L_j$ within time $O(L_j)$, we have $|a_j|\le C L_j$.
+
+The cylindrical barriers and the boundary values now give
+\[
+ |t|\le |a_j|+C+r^{-d}\quad\text{on each degenerate collar of }M_j .
+\]
+In fact the right side dominates the height at both ends of the collar and allows no interior crossing. This argument also works where $K$ is spacelike.
+
+\section*{6. Small flux on the cylindrical ends}\addcontentsline{toc}{section}{6. Small flux on the cylindrical ends}
+
+We use the following form of the local tilt estimate [5, Theorem 3.1]. On a smooth maximal hypersurface let $w$ be a smooth time function on the region under consideration. Suppose its nonnegative part on the surface is compact and the boundary misses $\{w>0\}$. With bounded local geometry in a reference timelike frame, bounded first and second derivatives of $w$, a uniform timelike lower bound for $dw$, and bounded $\sup_M w$, the tilt relative to that frame is bounded on $w\ge c>0$. The estimate is local to the nonnegative part. We may include a bound on $w$ itself by restricting to a finite time interval around this part in the respective charts. One can restrict the ambient open set to a coordinate strip when this part stays away from its edges. The reference fields below have uniformly bounded derivatives in those charts.
+
+\clearpage Rescale each degenerate collar by $r=e_j z$, $\tau=e_j t$. On $3/2\le z\le5/2$ the metric coefficients and their derivatives converge to the smooth near-horizon model in these coordinates. The preceding height bound gives
+\[
+ \sup|\tau|\le C(e_j L_j+e_j^{1-d})\longrightarrow0 .
+\]
+For a small constant $b>0$ use $w=\tau+b/8-b(z-2)^2$ on this strip. It is uniformly temporal for small $b$, since the limiting $d\tau$ is timelike there. Its value on the surface is negative at the edges and bounded below by a positive constant on a smaller strip around $2$. Hence the tilt is uniformly bounded on $z=2$.
+
+The graph along $Y/e_j$ has bounded first derivatives on that strip. Indeed its trajectories stay at fixed $z$, their flow over these short times is uniformly smooth, and they are uniformly timelike. In particular the two-dimensional area of the cut is uniformly bounded. The field $K=e_j\partial_\tau$ has components of size $O(e_j)$ in bounded frames. The tilt bound gives bounded components for the unit conormal in the hypersurface. We conclude
+\[
+ \left|\int_{M_j\cap\{r=2e_j\}} g(K,\nu_j)\,dA\right|\le C e_j ,
+\]
+where $\nu_j$ is the conormal pointing down the throat. This is an interior estimate at twice the truncation radius. No boundary derivative estimate is needed.
+
+\section*{7. The uniform height estimate}\addcontentsline{toc}{section}{7. The uniform height estimate}
+
+Here is a useful flux comparison on an end where $K$ is timelike. Write the hypersurface as $t=f$ on the annulus from a fixed interface to a truncation. Let $b$ be a strict lower barrier equal to $f$ at the truncation and strictly below $f$ at the interface. Then $f-b>0$ inside by section 2. The total flux of $J(df)$ toward the truncation, measured on any interior cut, is at least the flux of $J(db)$ evaluated at the truncation.
+
+To prove this choose a small positive regular level $\lambda$ of $f-b$ below its minimum at the interface. On the level surface the conormal pointing out of $\{f-b<\lambda\}$ is in the direction of $d(f-b)$. Hence strict concavity gives
+\[
+ (J(df)-J(db))\cdot d(f-b)\le0 .
+\]
+Orient the flux toward the removed end, which reverses this inequality. Conservation gives the flux of $J(df)$ across this level, summing all components, from any interior cut near the interface. Integrating $\partial_iJ^i(db)<0$ in the layer between that level and the truncation gives the asserted lower bound. This argument uses the ordinary divergence theorem only for $J(db)$ up to the boundary. The upper comparison gives the reverse inequality.
+
+Suppose $a_j\to+\infty$ on a subsequence. The bounded oscillation on the central region implies that at every fixed interface the height tends uniformly to $+\infty$. On ordinary horizon ends the comparison with $b_+$ of section 4 gives nonnegative flux toward the horizon. On the flat end it gives outward flux at least one for all large $j$. Each degenerate end contributes $O(e_j)$ by section 6. This contradicts zero total flux of $K^\top$ on the compact piece bounded by these interior cuts. Using $b_-$ excludes $a_j\to-\infty$. Thus $|a_j|$ is uniformly bounded.
+
+\clearpage Consequently
+\[
+ |t|\le C+r^{-d}\quad\text{at degenerate ends},\qquad |t|\le C
+ \quad\text{elsewhere}.
+\]
+For the ordinary ends add constants to the strict upper and lower barriers to dominate both boundary values. On the flat end constant graphs are maximal. More precisely one has $|t|\le C/R$ there, uniformly. To see this use
+\[
+ \pm B(R^{-1}-R^{-1-d'})
+\]
+as upper and lower barriers. Choose the fixed interface radius $R_1$ large and take $B=2(C+1)R_1$ if the height bound at $R_1$ is $C$. The bound $C$ can first be propagated by constant graphs from the original interface to all larger radii. The leading divergence of the upper barrier is $B d'(1+d')R^{-3-d'}$. The errors are $O(B R^{-3-\alpha}+B^2R^{-5})$ by the formula for $J$. They are dominated for $R\ge R_1$ since $d'<\alpha<1$. This gives the decay estimate.
+
+\section*{8. Taking the limit}\addcontentsline{toc}{section}{8. Taking the limit}
+
+Fix a compact subset in stationary spatial coordinates. Choose a smooth function $P$ of the spatial variables, zero on that subset, such that $t-P$ is temporal and $P$ dominates the absolute height bound at every end. This can be done by giving $P$ a sufficiently small multiple of $r^{-d_1}$ at a degenerate end with $d<d_1<1$, a small multiple of $-\log x$ at an ordinary horizon, and a small multiple of $R$ at infinity. Use cutoffs outside the chosen compact subset. Indeed $N|dP|_h$ and $|\beta\cdot dP|$ can both be made uniformly small. In particular the growth needed to dominate the cylindrical heights costs arbitrarily little in the timelike cone.
+
+For a fixed large constant $A$, the time function $w=t-P+A$ is positive with a uniform margin above the chosen compact subset on $M_j$. Its nonnegative part on $M_j$ lies in a fixed compact region and misses the boundary for large $j$. Apply [5, Theorem 3.1] on a slightly larger precompact open region. The tilt bound gives uniform spacelike graph estimates in timelike flow boxes. On compact sets in the $Y$-flow parametrization all relevant flow times and derivatives are bounded. Indeed near infinity and each horizon $Y$ preserves the radial coordinate. The graphs have locally uniform first derivative bounds with gradients in a compact subset of the spacelike cone, so the maximal equation is uniformly elliptic there. Interior quasilinear estimates and a diagonal subsequence give a smooth spacelike maximal limiting graph $M$ over the whole $t=0$ section along $Y$. Achronality passes to the limit by openness of timelike relation.
+
+\lead{Cauchy property.} Along an inextendible future causal curve $t$ runs from $-\infty$ to $+\infty$. The cone bounds of section 4 imply $1/r\le C_\gamma+C|t|$ on its visits to a degenerate end, by integration from the interface or a fixed point of the curve. The height of $M$ at the foot of the $Y$-orbit through the curve is thus at most $C'_\gamma(1+|t|^d)$ in absolute value. The difference of the two times runs from negative to positive. Hence there is an intersection. A smooth spacelike achronal graph has no two distinct causally related points, since a null connection can be made timelike by moving a point slightly in the surface. This proves the Cauchy assertion.
+
+\section*{9. End regularity}\addcontentsline{toc}{section}{9. End regularity}
+
+\lead{Degenerate components.} Repeat the estimate from section 6 on $r=\ell z$ with $\tau=\ell t$ for the limiting graph. The height is now $O(\ell^{1-d})$ uniformly on each fixed compact annulus. The estimate and elliptic regularity give convergence to the model $\tau=0$ section in every fixed local derivative norm. More precisely the rescaled graph is $O(\ell^{1-d})$ with derivatives on smaller annuli. To see this, the tilt estimate first gives compactness in smooth norms in charts following the timelike field. The limit is $\tau=0$, so on smaller charts one can also graph over stationary spatial coordinates. The equation linearized by integrating along the segment of slopes between zero and the graph has uniformly controlled coefficients, and the residual of the zero graph is $O(\ell)$. Interior Schauder estimates give the stated rate. The induced metric tends to the translation-invariant $h_0$ of section 3 on the cylinder. The second fundamental form is bounded. Both the lapse and shift of $K$ are $O(r)$ since $K=\ell\partial_\tau$ on these annuli.
+
+\clearpage \lead{Flat end.} The same argument with spatial scale $R=\ell z$, time $t/\ell$ and metric $\ell^{-2}g$ gives on large annuli a graph of rescaled height $O(\ell^{-2})$, with the corresponding local derivative estimates. Here the zero graph is exactly maximal and $K$ is timelike. Together with section 4 these estimates give the claimed decay of the induced metric and second fundamental form. The Killing shift is $O(R^{-\alpha})$ and the lapse tends to one.
+
+\lead{Nondegenerate components.} The change
+\[
+ T=x\sinh(\kappa t),\qquad X=x\cosh(\kappa t)
+\]
+gives a smooth metric at $T=X=0$ after adjusting the additive time constant. Indeed $dx^2-\kappa^2x^2dt^2=dX^2-dT^2$ and $u\,dv=(X-T)d(X+T)/2$. All other coefficients depend smoothly on $x^2=X^2-T^2$ and the angles. The simultaneous sign reversal of $T,X$ is an isometry in this extension. We first show the limiting surface has uniformly bounded tilt relative to a smooth frame at the bifurcation sphere.
+
+Let $|t|\le C_0$ after the constant adjustment. Around $x=\ell$ use $z=x/\ell$ and metric $\ell^{-2}g$, leaving $t$ unscaled. On any fixed strip $|\log z|\le L$ the reference geometry is uniformly bounded in the scaled frames. In angular charts of size $\ell$ it tends to the product of $dz^2-\kappa^2 z^2 dt^2$ with a flat two-plane. Choose small $b>0$ with $b<1/(2\kappa)$ and set
+\[
+ w=t+C_0+2-b\sqrt{1+(\log z)^2}.
+\]
+Take $b<1$ and then $L$ large enough that $w<0$ on both edges of the strip on the graph. The differential is uniformly timelike for this fixed strip and all sufficiently small $\ell$. Apply [5, Theorem 3.1] on the strip including the full compact angular section. The resulting uniform tilt bound at $z=1$ gives the required bound in a smooth frame since the Rindler rapidity $\kappa t$ is bounded.
+
+The surface is a graph $T=U(X,y)$ on $0<X<\delta$ for some uniform $\delta>0$. In fact $|T|\le \theta X$ for a fixed $\theta<1$, and $\partial_T$ is timelike in this collar. The original graph over $(x,y)$ reaches $X=0$ and covers all small positive $X$ by continuity. Achronality gives injectivity on each such timelike line in the wedge. The tilt bound gives uniform spacelikeness. Extend $U$ oddly across $X=0$. This Lipschitz graph is a weak maximal graph on both sides together. Indeed the graph volume density is unchanged under reversal of $T,X$ with $U_X$ unchanged and $U_y$ reversed. Its derivative with respect to $U_X$ therefore agrees at the reflected points. In integration by parts outside $|X|\le\epsilon$ the two boundary terms cancel in the limit since test values differ by $O(\epsilon)$ and the flux is bounded. The equation is uniformly elliptic in this coordinate neighborhood. To see the regularity step, take first difference quotients of the weak graph equation. They solve linear divergence form equations with bounded lower coefficients and bounded inhomogeneous terms in divergence and ordinary form. These bounds follow from the smooth graph integrand on a compact set of uniformly spacelike slopes. The standard local energy and Hölder estimates, uniform in the difference step, give a Hölder gradient. Schauder estimates then give a smooth extension. The lapse and shift of $K$ vanish there because $K=\kappa(X\partial_T+T\partial_X)$.
+
+\section*{10. The lapse and the staticity identity}\addcontentsline{toc}{section}{10. The lapse and the staticity identity}
+
+Let $n$ denote the future unit normal to $M$, $A_{ij}=g(\nabla_i n,e_j)$ its second fundamental form and $K=L n+Z$ the lapse-shift decomposition along $M$. The lapse obeys the maximal Jacobi equation
+\[
+ \Delta_M L=(|A|^2+\operatorname{Ric}(n,n))L .
+\]
+Indeed Killing translates preserve maximality. The coefficient is nonnegative by the Einstein--Maxwell equations. The end values in section 9 and the strong maximum principle give $L>0$. Each stationary orbit crosses $M$ exactly once. Along a fixed orbit the difference of $t$ from the graph height changes sign by the end bounds and preservation of the radial variables under $Y$ near the ends. At each zero the crossing has the same strict sign by $L>0$. This proves the foliation assertion and completes the geometric theorem.
+
+\clearpage \lead{Application and limitation.} Assume now $\mathcal L_K F=0$. In the usual Einstein--Maxwell normalization let $E_i=F(e_i,n)$ and $B_i=(*F)(e_i,n)$ in an oriented frame $(n,e_1,e_2,e_3)$. Then the momentum constraint and Killing equation give
+\[
+ \operatorname{div}A=2 E\times B,\qquad D_{(i}Z_{j)}=-L A_{ij}.
+\]
+The closed form $(*F)(\,\cdot\,,K)$ has a global potential $\Psi$ by invariance, the Maxwell equations and simple connectedness. On the slice $\nabla\Psi=LB+Z\times E$. The potential tends to a constant $\Psi_i$ at each horizon and may be set to zero at infinity. Indeed on a Killing horizon $\operatorname{Ric}(K,K)=0$ by Raychaudhuri, so both $F(\,\cdot\,,K)$ and its dual annihilate horizon tangents. Stationarity then gives uniform limits in the collars. The Maxwell field is bounded in the slice frames. On a cylindrical end this follows from $F_{va}=O(r)$ in Gaussian null coordinates and smoothness of the remaining coefficients. In the bifurcation coordinates $F_{va}=O(u)$, and $u\,dv$ and $dv\wedge du$ extend smoothly.
+
+Integrate the momentum equation against $Z$ and use $\operatorname{div} B=0$. With magnetic fluxes $P_i$ oriented out of the truncated slice one obtains
+\[
+ \int_M L\left(\tfrac12|A|^2+|B|^2\right)dV=\sum_i\Psi_i P_i .
+\]
+The boundary term from $A(Z,\nu)$ vanishes at the horizon ends by section 9 and at infinity by $O(R^{1-2\alpha})$. All volume integrals converge, since a cylindrical volume element is comparable to $dr/r$ times the angular measure and $L,Z=O(r)$.
+
+If a common constant electromagnetic duality rotation makes all magnetic fluxes zero, the identity gives $A=B=0$. This includes a single component, exact $F$, or collinear electric and magnetic charge pairs. The shift is then a Killing field of the spatial metric decaying at infinity, hence zero. For example, integrate the Killing Jacobi equation twice on escaping unit geodesics. The asymptotic bounds give $|Z|+R|DZ|=O(R^{-\alpha})$ and curvature $O(R^{-3})$. From each sufficiently remote point of radius $R$ an outward radial initial direction gives a geodesic with radius at least $R+s/2$, by the asymptotic connection bound. In a parallel frame,
+\[
+ |Z(0)|\le C\int_0^\infty s(R+s/2)^{-3}|Z(s)|\,ds .
+\]
+Taking the supremum beyond $R$ forces vanishing for large $R$, hence everywhere. Thus $K$ is hypersurface orthogonal by the stationary foliation. Apply [7, Theorem 1.1] using the original regular section of section 2, whose closure has compact interior part and simply connected interior. All components must be degenerate if there is more than one.
+
+The common rotation condition is needed for this last argument. This distinction also matters when interpreting the staticity discussion in [8, p. 4] and [9, Remark 4.1]. For general independent electric and magnetic charges on several components the right-hand side has not been shown to vanish. The construction of the maximal slice requires no such condition. We do not deduce general mixed-component nonexistence for PC-8427 from the single-potential staticity formula of [6].
+
+\small\setlength{\parskip}{3pt}\section*{References}\addcontentsline{toc}{section}{References}
+
+[1] P. T. Chruściel, J. Lopes Costa and M. Heusler, \emph{Stationary Black Holes: Uniqueness and Beyond}, arXiv:1205.6112.
+
+[2] P. T. Chruściel and J. Lopes Costa, \emph{On uniqueness of stationary vacuum black holes}, arXiv:0806.0016.
+
+[3] A. Colling, D. Katona and J. Lucietti, \emph{Rigidity of the extremal Kerr--Newman horizon}, arXiv:2406.07128.
+
+[4] P. T. Chruściel and R. M. Wald, \emph{Maximal hypersurfaces in asymptotically stationary spacetimes}, arXiv:gr-qc/9304009.
+
+[5] R. Bartnik, \emph{Regularity of variational maximal surfaces}, Acta Math. 161 (1988), 145--181. DOI 10.1007/BF02392297.
+
+[6] D. Sudarsky and R. M. Wald, \emph{Mass formulas for stationary Einstein--Yang--Mills black holes and a simple proof of two staticity theorems}, arXiv:gr-qc/9305023.
+
+[7] P. T. Chruściel and P. Tod, \emph{The classification of static electro-vacuum space-times containing an asymptotically flat spacelike hypersurface with compact interior}, arXiv:gr-qc/0512043.
+
+[8] Q. Han, M. Khuri, G. Weinstein and J. Xiong, \emph{Electrovacuum Black Hole Uniqueness}, arXiv:2609.11140.
+
+[9] Y. Huang, J. Li and X.-P. Zhu, \emph{Nonexistence of Multiple Black Holes in Stationary Analytic Vacuum Spacetimes}, arXiv:2611.03766.
+
+\end{document}
